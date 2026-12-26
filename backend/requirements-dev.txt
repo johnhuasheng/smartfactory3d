@@ -1,0 +1,5 @@
+-r requirements.txt
+-r requirements-comm.txt
+pytest>=8
+httpx>=0.27
+pytest-xdist>=3

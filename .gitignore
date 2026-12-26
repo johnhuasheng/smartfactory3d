@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+*.log
+验收截图/
+frontend/dist-web/
