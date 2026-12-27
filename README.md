@@ -1,3 +1,23 @@
+# SmartFactory 3D 虚拟产线
+
+跟随工件从上料、加工、视觉检测到分拣入库，观察虚拟 PLC 扫描、三维产线状态和统计曲线之间的对应关系。
+
+[手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/smartfactory3d/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [界面总览](https://github.com/johnhuasheng/smartfactory3d/blob/main/docs/overview.jpg)
+- [仿真逻辑](https://github.com/johnhuasheng/smartfactory3d/tree/main/backend/app)
+- [验收截图](https://github.com/johnhuasheng/smartfactory3d/tree/main/%E9%AA%8C%E6%94%B6%E6%88%AA%E5%9B%BE)
+
+手机可阅读说明并查看项目资料。完整功能需要在电脑上安装依赖或连接相应设备。
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # SmartFactory 3D
 
 工业级 3D 智能工厂数字孪生系统。一条完整的自动化产线在电脑里运行：上料、加工、视觉检测、机器人分拣、料箱入库，全部由虚拟 PLC 按扫描周期控制，三维画面、曲线和报表反映的是同一份仿真状态。
